@@ -1,3 +1,21 @@
-Welcome to the ocu-log wiki!
+`qu ⠶ reed ⠶ log ⠶ ocu`
 
-If you're looking for a paper log see https://github.com/naiveoculus/log/wiki
+__Note__ – for paper log see `spin`⠶`ocu`⠶[`log`](https://github.com/naiveoculus/log/wiki)
+
+# Entries
+
+## ⑱
+
+- [[18⠶Jan]]
+
+# Sibling logs
+
+- [`web`](https://github.com/qu-reeds/web-log/wiki/) (Web links)
+- [`bio`](https://github.com/qu-reeds/bio-log/wiki/) (Bioscience)
+- [`inf`](https://github.com/qu-reeds/inf-log/wiki/) (News outlets)
+- [`lus`](https://github.com/qu-reeds/lus-log/wiki/) (French language)
+- [`src`](https://github.com/qu-reeds/src-log/wiki/) (Source code)
+- [`doc`](https://github.com/qu-reeds/doc-log/wiki/) (Documentation)
+- [`vid`](https://github.com/qu-reeds/vid-log/wiki/) (Videos)
+- [`edu`](https://github.com/qu-reeds/edu-log/wiki/) (Educational material)
+- [`pol`](https://github.com/qu-reeds/pol-log/wiki/) (Geopolitical data)
