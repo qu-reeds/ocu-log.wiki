@@ -53,3 +53,4 @@
 - [ ] https://alexgkendall.com/computer_vision/Reprojection_losses_geometry_computer_vision/
 - [ ] https://miguelgfierro.com/blog/2018/introduction-to-recommendation-systems-with-deep-autoencoders/
 - [ ] http://smerity.com/articles/2017/mixture_of_softmaxes.html
+- [ ] https://www.slideshare.net/mobile/moustaki/deep-learning-for-recommender-systems-86752234
