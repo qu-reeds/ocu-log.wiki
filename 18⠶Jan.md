@@ -52,3 +52,4 @@
 - [ ] https://openreview.net/group?id=ICLR.cc/2018/Conference
 - [ ] https://alexgkendall.com/computer_vision/Reprojection_losses_geometry_computer_vision/
 - [ ] https://miguelgfierro.com/blog/2018/introduction-to-recommendation-systems-with-deep-autoencoders/
+- [ ] http://smerity.com/articles/2017/mixture_of_softmaxes.html
