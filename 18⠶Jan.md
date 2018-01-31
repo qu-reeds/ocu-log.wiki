@@ -58,3 +58,8 @@
 - [ ] https://obilaniu6266h16.wordpress.com/2016/02/04/einstein-summation-in-numpy/
 - [ ] https://distill.pub/2017/ctc/
 - [ ] https://distill.pub/2017/aia/
+
+## 31
+
+- [ ] https://hintikka.github.io/blog/ijcai16-papers.html
+- [ ] https://hintikka.github.io/blog/kdd16-papers.html
