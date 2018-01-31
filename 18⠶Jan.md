@@ -63,4 +63,3 @@
 
 - [ ] https://hintikka.github.io/blog/ijcai16-papers.html
 - [ ] https://hintikka.github.io/blog/kdd16-papers.html
-- [ ] http://u.cs.biu.ac.il/~yogo/nnlp.pdf
