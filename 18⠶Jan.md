@@ -66,3 +66,4 @@
 - [ ] https://hintikka.github.io/blog/kdd16-papers.html
 - [ ] https://epicenter.tv/episode/217/
 - [ ] https://blog.openai.com/requests-for-research-2/
+- [ ] https://medium.com/@awjuliani/making-sense-of-the-bias-variance-trade-off-in-deep-reinforcement-learning-79cf1e83d565
