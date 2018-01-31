@@ -65,3 +65,4 @@
 - [ ] https://hintikka.github.io/blog/ijcai16-papers.html
 - [ ] https://hintikka.github.io/blog/kdd16-papers.html
 - [ ] https://epicenter.tv/episode/217/
+- [ ] https://blog.openai.com/requests-for-research-2/
