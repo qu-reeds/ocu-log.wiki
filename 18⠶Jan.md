@@ -54,3 +54,4 @@
 - [ ] https://miguelgfierro.com/blog/2018/introduction-to-recommendation-systems-with-deep-autoencoders/
 - [ ] http://smerity.com/articles/2017/mixture_of_softmaxes.html
 - [ ] https://www.slideshare.net/mobile/moustaki/deep-learning-for-recommender-systems-86752234
+- [ ] https://tryolabs.com/blog/2018/01/18/faster-r-cnn-down-the-rabbit-hole-of-modern-object-detection/
