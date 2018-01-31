@@ -55,3 +55,6 @@
 - [ ] http://smerity.com/articles/2017/mixture_of_softmaxes.html
 - [ ] https://www.slideshare.net/mobile/moustaki/deep-learning-for-recommender-systems-86752234
 - [ ] https://tryolabs.com/blog/2018/01/18/faster-r-cnn-down-the-rabbit-hole-of-modern-object-detection/
+- [ ] https://obilaniu6266h16.wordpress.com/2016/02/04/einstein-summation-in-numpy/
+- [ ] https://distill.pub/2017/ctc/
+- [ ] https://distill.pub/2017/aia/
