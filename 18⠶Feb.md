@@ -7,3 +7,4 @@
 ## 2
 
 - [ ] https://github.com/spin-doc/MIT6.S094/blob/master/ref-list.md
+- [ ] https://google.github.io/seq2seq/
