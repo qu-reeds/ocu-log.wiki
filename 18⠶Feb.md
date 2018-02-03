@@ -9,3 +9,7 @@
 - [ ] https://github.com/spin-doc/MIT6.S094/blob/master/ref-list.md
 - [ ] https://google.github.io/seq2seq/
 - [ ] https://medium.com/ai-society/gans-from-scratch-1-a-deep-introduction-with-code-in-pytorch-and-tensorflow-cb03cdcdba0f
+
+## 3
+
+- [ ] https://medium.com/@keeper6928/mltest-automatically-test-neural-network-models-in-one-function-call-eb6f1fa5019d
