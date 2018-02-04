@@ -15,3 +15,4 @@
 - [ ] https://medium.com/@keeper6928/mltest-automatically-test-neural-network-models-in-one-function-call-eb6f1fa5019d
 - [ ] https://lilianweng.github.io/lil-log/2017/08/20/from-GAN-to-WGAN.html
 - [ ] https://tensorflow.rstudio.com/blog/dl-for-cancer-immunotherapy.html
+- [ ] https://developers.google.com/machine-learning/glossary/
