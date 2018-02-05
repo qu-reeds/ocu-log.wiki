@@ -16,3 +16,9 @@
 - [ ] https://lilianweng.github.io/lil-log/2017/08/20/from-GAN-to-WGAN.html
 - [ ] https://tensorflow.rstudio.com/blog/dl-for-cancer-immunotherapy.html
 - [ ] https://developers.google.com/machine-learning/glossary/
+
+## 5
+
+- [x] https://medium.com/ai%C2%B3-theory-practice-business/understanding-hintons-capsule-networks-part-i-intuition-b4b559d1159b
+- [x] https://medium.com/ai%C2%B3-theory-practice-business/understanding-hintons-capsule-networks-part-ii-how-capsules-work-153b6ade9f66
+- [x] https://medium.com/ai%C2%B3-theory-practice-business/understanding-hintons-capsule-networks-part-iii-dynamic-routing-between-capsules-349f6d30418
