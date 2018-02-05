@@ -24,3 +24,4 @@
 - [x] https://medium.com/ai%C2%B3-theory-practice-business/understanding-hintons-capsule-networks-part-iii-dynamic-routing-between-capsules-349f6d30418
 - [ ] https://medium.freecodecamp.org/how-you-can-train-an-ai-to-convert-your-design-mockups-into-html-and-css-cc7afd82fed4
 - [ ] http://www.argmin.net/2018/02/05/linearization/
+- [ ] https://eng.uber.com/neural-networks/
