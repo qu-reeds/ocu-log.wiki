@@ -25,3 +25,7 @@
 - [ ] https://medium.freecodecamp.org/how-you-can-train-an-ai-to-convert-your-design-mockups-into-html-and-css-cc7afd82fed4
 - [ ] http://www.argmin.net/2018/02/05/linearization/
 - [ ] https://eng.uber.com/neural-networks/
+
+## 6
+
+- [ ] http://tomaugspurger.github.io/distributed-joblib.html
