@@ -30,3 +30,4 @@
 
 - [ ] http://tomaugspurger.github.io/distributed-joblib.html
 - [x] http://www.inference.vc/pruning-neural-networks-two-recent-papers/
+- [ ] http://www.inference.vc/design-patterns/
