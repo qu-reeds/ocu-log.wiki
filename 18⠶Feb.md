@@ -31,4 +31,8 @@
 - [ ] http://tomaugspurger.github.io/distributed-joblib.html
 - [x] http://www.inference.vc/pruning-neural-networks-two-recent-papers/
 - [ ] http://www.inference.vc/design-patterns/
+
+## 7
+
 - [ ] https://towardsdatascience.com/machine-learning-for-healthcare-at-nips-c96127bbbae
+- [x] http://www.cs.technion.ac.il/~elad/talks/2017/Singapore-Talk-CSCtoCNN.pdf
