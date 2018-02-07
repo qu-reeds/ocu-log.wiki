@@ -31,3 +31,4 @@
 - [ ] http://tomaugspurger.github.io/distributed-joblib.html
 - [x] http://www.inference.vc/pruning-neural-networks-two-recent-papers/
 - [ ] http://www.inference.vc/design-patterns/
+- [ ] https://towardsdatascience.com/machine-learning-for-healthcare-at-nips-c96127bbbae
