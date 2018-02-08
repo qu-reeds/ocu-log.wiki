@@ -41,3 +41,4 @@
 
 - [ ] https://medium.com/swlh/only-numpy-decoupled-recurrent-neural-network-modified-nn-from-google-brain-implementation-with-7f328e7899e6
 - [ ] https://towardsdatascience.com/only-numpy-implementing-gan-general-adversarial-networks-and-adam-optimizer-using-numpy-with-2a7e4e032021
+- [ ] https://github.com/sjchoi86/bayes-nn
