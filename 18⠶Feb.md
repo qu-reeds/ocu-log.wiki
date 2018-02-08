@@ -36,3 +36,7 @@
 
 - [ ] https://towardsdatascience.com/machine-learning-for-healthcare-at-nips-c96127bbbae
 - [x] http://www.cs.technion.ac.il/~elad/talks/2017/Singapore-Talk-CSCtoCNN.pdf
+
+## 8
+
+- [ ] https://medium.com/swlh/only-numpy-decoupled-recurrent-neural-network-modified-nn-from-google-brain-implementation-with-7f328e7899e6
