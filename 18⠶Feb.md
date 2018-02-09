@@ -49,3 +49,4 @@
 - [ ] http://incompleteideas.net/book/bookdraft2018jan1.pdf
 - [ ] http://mattpitkin.github.io/samplers-demo/pages/samplers-samplers-everywhere/
 - [ ] http://www.cs.virginia.edu/~robins/Alan_Turing%27s_Forgotten_Ideas.pdf
+- [ ] http://ruder.io/optimizing-gradient-descent/
