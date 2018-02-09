@@ -46,3 +46,4 @@
 ## 9
 
 - [ ] https://blog.openai.com/discovering-types-for-entity-disambiguation/
+- [ ] http://incompleteideas.net/book/bookdraft2018jan1.pdf
