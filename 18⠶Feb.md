@@ -56,3 +56,4 @@
 
 - [ ] https://github.com/oxford-cs-deepnlp-2017
 - [ ] http://www.wildml.com/2018/02/introduction-to-learning-to-trade-with-reinforcement-learning/
+- [ ] http://www.argmin.net/2018/02/08/lqr/
