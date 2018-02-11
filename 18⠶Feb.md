@@ -58,3 +58,4 @@
 - [ ] http://www.wildml.com/2018/02/introduction-to-learning-to-trade-with-reinforcement-learning/
 - [ ] http://www.argmin.net/2018/02/08/lqr/
 - [ ] https://hsaghir.github.io/data_science/denoising-vs-variational-autoencoder/
+- [ ] https://nlp.stanford.edu/projects/nmt/Luong-Cho-Manning-NMT-ACL2016-v4.pdf
