@@ -51,3 +51,7 @@
 - [ ] http://www.cs.virginia.edu/~robins/Alan_Turing%27s_Forgotten_Ideas.pdf
 - [ ] http://ruder.io/optimizing-gradient-descent/
 - [ ] http://mortendahl.github.io/2017/09/19/private-image-analysis-with-mpc/
+
+## 11
+
+- [ ] https://github.com/oxford-cs-deepnlp-2017
