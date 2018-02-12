@@ -60,3 +60,7 @@
 - [ ] https://hsaghir.github.io/data_science/denoising-vs-variational-autoencoder/
 - [ ] https://nlp.stanford.edu/projects/nmt/Luong-Cho-Manning-NMT-ACL2016-v4.pdf
 - [ ] https://github.com/rasbt/deep-learning-book/blob/master/code/model_zoo/pytorch_ipynb/resnet-ex-1.ipynb
+
+## 12
+
+- [ ] http://www.inference.vc/maximum-likelihood-for-representation-learning-2/
