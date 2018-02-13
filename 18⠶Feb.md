@@ -71,3 +71,4 @@
 - [ ] https://www.kaggle.com/shikhar1/train-test-similarity
 - [ ] https://medium.com/stanford-ai-for-healthcare
 - [ ] https://magenta.tensorflow.org/onsets-frames
+- [ ] https://medium.com/amplify-partners/age-of-ai-talk-deep-learning-est-morte-vive-differentiable-programming-6b1a1c9800d8
