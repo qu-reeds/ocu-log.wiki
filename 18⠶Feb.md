@@ -64,3 +64,7 @@
 ## 12
 
 - [ ] http://www.inference.vc/maximum-likelihood-for-representation-learning-2/
+
+## 13
+
+- [ ] https://documents.epfl.ch/users/f/fl/fleuret/www/dlc/#course-10
