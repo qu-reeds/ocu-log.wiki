@@ -68,3 +68,4 @@
 ## 13
 
 - [ ] https://documents.epfl.ch/users/f/fl/fleuret/www/dlc/#course-10
+- [ ] https://www.kaggle.com/shikhar1/train-test-similarity
