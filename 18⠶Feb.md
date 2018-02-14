@@ -78,3 +78,4 @@
 ## 14
 
 - [ ] https://medium.com/@mark_riedl/computational-creativity-as-meta-search-6cad95da923b
+- [ ] https://research.fb.com/announcing-tensor-comprehensions/
