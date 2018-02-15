@@ -81,3 +81,7 @@
 - [ ] https://research.fb.com/announcing-tensor-comprehensions/
 - [ ] https://www.alexirpan.com/2018/02/14/rl-hard.html
 - [ ] http://smerity.com/articles/2016/architectures_are_the_new_feature_engineering.html
+
+## 15
+
+- [ ] https://rviews.rstudio.com/2018/02/14/deep-learning-rstudio-conf-2018/
