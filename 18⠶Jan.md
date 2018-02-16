@@ -57,7 +57,7 @@
 - [ ] https://tryolabs.com/blog/2018/01/18/faster-r-cnn-down-the-rabbit-hole-of-modern-object-detection/
 - [ ] https://obilaniu6266h16.wordpress.com/2016/02/04/einstein-summation-in-numpy/
 - [ ] https://distill.pub/2017/ctc/
-- [ ] https://distill.pub/2017/aia/
+- [x] https://distill.pub/2017/aia/
 - [ ] https://regularize.wordpress.com/2017/02/24/the-origin-of-the-douglas-rachford-iteration/
 
 ## 31
