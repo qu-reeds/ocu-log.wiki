@@ -92,3 +92,4 @@
 ## 16
 
 - [ ] https://documents.epfl.ch/users/f/fl/fleuret/www/dlc/
+- [ ] https://blog.openai.com/interpretable-machine-learning-through-teaching/
