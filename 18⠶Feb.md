@@ -88,3 +88,7 @@
 - [ ] https://medium.com/@nikasa1889/a-guide-to-receptive-field-arithmetic-for-convolutional-neural-networks-e0f514068807
 - [ ] https://www.interaliamag.org/interviews/mario-klingemann/
 - [ ] https://moalquraishi.wordpress.com/2018/02/15/protein-linguistics/
+
+## 16
+
+- [ ] https://documents.epfl.ch/users/f/fl/fleuret/www/dlc/
