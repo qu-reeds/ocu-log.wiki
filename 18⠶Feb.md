@@ -87,3 +87,4 @@
 - [ ] https://rviews.rstudio.com/2018/02/14/deep-learning-rstudio-conf-2018/
 - [ ] https://medium.com/@nikasa1889/a-guide-to-receptive-field-arithmetic-for-convolutional-neural-networks-e0f514068807
 - [ ] https://www.interaliamag.org/interviews/mario-klingemann/
+- [ ] https://moalquraishi.wordpress.com/2018/02/15/protein-linguistics/
