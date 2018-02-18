@@ -93,3 +93,7 @@
 
 - [ ] https://documents.epfl.ch/users/f/fl/fleuret/www/dlc/
 - [ ] https://blog.openai.com/interpretable-machine-learning-through-teaching/
+
+## 17
+
+- [ ] https://thinkingwires.com/posts/2018-02-13-irl-tutorial-1.html
