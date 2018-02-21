@@ -113,3 +113,4 @@
 ## 21
 
 - https://mobile.twitter.com/ChrSzegedy/status/966170190701457408
+- [ ] https://www.endgame.com/blog/technical-blog/malicious-use-artificial-intelligence-infosec
