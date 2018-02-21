@@ -97,3 +97,7 @@
 ## 17
 
 - [ ] https://thinkingwires.com/posts/2018-02-13-irl-tutorial-1.html
+
+## 20
+
+- [ ] http://www.argmin.net/2018/02/20/outsider-rl/
