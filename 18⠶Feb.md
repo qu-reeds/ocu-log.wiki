@@ -88,12 +88,28 @@
 - [ ] https://medium.com/@nikasa1889/a-guide-to-receptive-field-arithmetic-for-convolutional-neural-networks-e0f514068807
 - [ ] https://www.interaliamag.org/interviews/mario-klingemann/
 - [ ] https://moalquraishi.wordpress.com/2018/02/15/protein-linguistics/
+- [ ] https://towardsdatascience.com/turning-up-the-heat-the-mechanics-of-model-distillation-25ca337b5c7c
+- https://mobile.twitter.com/SilverJacket/status/964219816944037889
 
 ## 16
 
 - [ ] https://documents.epfl.ch/users/f/fl/fleuret/www/dlc/
 - [ ] https://blog.openai.com/interpretable-machine-learning-through-teaching/
+- [ ] https://dawn.cs.stanford.edu/2017/07/16/weak-supervision/
+- [ ] https://thinkingwires.com/posts/2018-02-13-irl-tutorial-1.html
 
 ## 17
 
 - [ ] https://thinkingwires.com/posts/2018-02-13-irl-tutorial-1.html
+- https://mobile.twitter.com/kdnuggets/status/964892443828215808
+- https://mobile.twitter.com/RogerGrosse/status/964502294216806400
+- https://mobile.twitter.com/ebetica/status/964599914566123521
+- https://medium.com/@timhwang/machine-deception-paper-roundup-7e9fee9771b9
+
+## 19
+
+- https://mobile.twitter.com/_rockt/status/965590344636227584
+
+## 21
+
+- https://mobile.twitter.com/ChrSzegedy/status/966170190701457408
