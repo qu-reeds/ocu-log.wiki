@@ -123,3 +123,8 @@
 - [ ] https://www.endgame.com/blog/technical-blog/malicious-use-artificial-intelligence-infosec
 - [ ] http://www.offconvex.org/2018/02/17/generalization2/
   - [`tw`](https://twitter.com/prfsanjeevarora/status/966101795033448448)
+- [ ] http://www.argmin.net/2018/02/20/reinforce/
+
+## 22
+
+- [ ] http://www.goldsborough.me/ml/ai/python/2018/02/04/20-17-20-a_promenade_of_pytorch/
