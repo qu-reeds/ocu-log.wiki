@@ -129,3 +129,4 @@
 
 - [ ] http://www.goldsborough.me/ml/ai/python/2018/02/04/20-17-20-a_promenade_of_pytorch/
 - [ ] https://deepmind.com/blog/research-department-veterans-affairs/
+- [ ] https://www.kaggle.com/aakashnain/eagerfmnist/
